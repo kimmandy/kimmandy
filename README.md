@@ -85,18 +85,7 @@
 ![RViz2](https://img.shields.io/badge/RViz2-3A4A6B?style=for-the-badge)
 ![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge)
 
-### 📊 Stats
 
-<p>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=kimmandy&theme=cobalt&show_icons=true&hide_border=true" alt="Kimmandy's GitHub stats"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimmandy&theme=cobalt&layout=compact&hide_border=true" alt="Top languages"/>
-  </a>
-</p>
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=pmhyang69)](https://solved.ac/pmhyang69/)
 
 ### 📫 Contact
 
